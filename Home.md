@@ -1,4 +1,4 @@
-Welcome to the AnketAppBlockchain wiki!
+
 # AnketAppBlockchain
 
 Projemizin içeriği, Açık Oylama sistemi simülasyonudur diyebiliriz.E-oylama sistemi sayesinde blockchain kullanılarak oylarımızın güvenliği sistem tarafından otomatik olarak sağlanacaktır.
